@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-28T21:00:38+08:00",
+  "updated": "2026-11-29T04:45:42+08:00",
   "psi": {
-    "north": 32,
-    "south": 31,
-    "east": 39,
-    "west": 28,
-    "central": 33
+    "north": 36,
+    "south": 35,
+    "east": 41,
+    "west": 30,
+    "central": 43
   },
   "pm25": {
-    "north": 8,
-    "south": 7,
-    "east": 9,
+    "north": 9,
+    "south": 9,
+    "east": 10,
     "west": 7,
-    "central": 8
+    "central": 10
   }
 }
